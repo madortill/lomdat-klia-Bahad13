@@ -13,7 +13,7 @@
   
       <div class="start-text">
         <h1 class="start-text-title">!!!סיימתם את הלומדה בהצלחה</h1>
-        <p class="start-text-fill">סיימתם את הלומדה והצלחתם לענות על כל השאלות ומילאתם</p>
+        <p class="start-text-fill">סיימתם את הלומדה והצלחתם לענות על כל השאלות </p>
         <div class="score-box">
   <p class="score-title">הציון שלכם</p>
 
@@ -253,7 +253,7 @@ export default {
    width: 40vw;
     background-color: rgba(255, 255, 255, 0.6); /* 60% לבן */
     border-radius: 5%;
-    padding: 5vw; 
+    padding: 2.5vw; 
     font-family: "OH_ElonWiess" ;
   }
   
@@ -298,7 +298,7 @@ export default {
   }
 
   .score-box {
-  margin: 2rem auto;
+  margin: 1rem auto;
   text-align: center;
 }
 
@@ -310,11 +310,11 @@ export default {
 }
 
 .score-number {
-  font-family: "ElonWiess", sans-serif;
-  font-size: 4.5rem;
+  font-family: "Karantina-Bold", sans-serif;
+  font-size: 2.5rem;
   color: #073799;
-  margin: 0.3rem 0 0;
-  line-height: 1;
+  margin: 0 0 0;
+  line-height: 0.8;
 }
 
 .score-percentage {
@@ -322,6 +322,6 @@ export default {
   font-size: 1.4rem;
   font-weight: 500;
   color: #992211;
-  margin: 0.5rem 0 0;
+  margin: 00 0;
 }
   </style>
